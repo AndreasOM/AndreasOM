@@ -15,7 +15,7 @@ In my spare time I love to code.
 This excludes archived, disabled, empty, and private repos.
 
 ## Repos with Recent Pushes
-- [AndreasOM/AndreasOM](https://github.com/AndreasOM/AndreasOM) on 2026-12-28
+- [AndreasOM/AndreasOM](https://github.com/AndreasOM/AndreasOM) on 2026-12-29
 - [AndreasOM/fiiish-v3](https://github.com/AndreasOM/fiiish-v3) on 2026-12-19
 - [AndreasOM/omg-lib](https://github.com/AndreasOM/omg-lib) on 2026-12-17
 - [AndreasOM/omg_lifecycle_plugin_ios](https://github.com/AndreasOM/omg_lifecycle_plugin_ios) on 2026-12-17
@@ -47,8 +47,8 @@ This excludes archived, disabled, empty, and private repos.
 ## All-Time Language Stats
 - Rust: 58%, 2.1 MiB
 - GDScript: 23%, 843 KiB
-- Shell: 4%, 131.5 KiB
 - ShaderLab: 4%, 159.5 KiB
-- C#: 3%, 115.1 KiB
+- Shell: 4%, 131.5 KiB
 - GLSL: 3%, 105 KiB
+- C#: 3%, 115.1 KiB
 
